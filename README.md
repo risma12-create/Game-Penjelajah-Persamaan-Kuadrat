@@ -1,0 +1,1 @@
+# Game-Penjelajah-Persamaan-Kuadrat
